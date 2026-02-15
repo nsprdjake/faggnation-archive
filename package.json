@@ -1,0 +1,8 @@
+{
+  "name": "faggnation-archive",
+  "version": "1.0.0",
+  "description": "Complete archive of Faggnation video podcast (2009-2010)",
+  "scripts": {
+    "dev": "python3 -m http.server 3000"
+  }
+}

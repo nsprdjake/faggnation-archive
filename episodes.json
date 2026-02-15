@@ -1,0 +1,165 @@
+[
+  {
+    "number": 1,
+    "title": "Episode 1",
+    "date": "2009-12-15",
+    "videoUrl": "http://faggnation.com/media/episode1.mp4",
+    "hdUrl": "http://faggnation.com/media/episode1-HD.mp4",
+    "size": "121MB",
+    "hdSize": "1.5GB",
+    "description": "The very first episode of Faggnation - a gay spin on Diggnation"
+  },
+  {
+    "number": 2,
+    "title": "Craigslist. Spaceship. Bears. Toilet Humor.",
+    "date": "2009-12-30",
+    "videoUrl": "http://faggnation.com/media/episode2.mp4",
+    "size": "641MB",
+    "description": "Episode 2 covering Craigslist adventures, spaceships, bears, and toilet humor"
+  },
+  {
+    "number": 3,
+    "title": "Episode 3",
+    "date": "2010-01-03",
+    "videoUrl": "http://faggnation.com/media/episode3.mp4",
+    "audioUrl": "http://faggnation.com/media/episode3.mp3",
+    "size": "106MB",
+    "description": "Episode 3"
+  },
+  {
+    "number": 4,
+    "title": "Episode 4",
+    "date": "2010-01-08",
+    "videoUrl": "http://faggnation.com/media/fagg4.mp4",
+    "hdUrl": "http://faggnation.com/media/fagg4-hd.mp4",
+    "audioUrl": "http://faggnation.com/media/fagg4.mp3",
+    "size": "269MB",
+    "description": "Episode 4"
+  },
+  {
+    "number": 5,
+    "title": "Episode 5",
+    "date": "2010-02-05",
+    "videoUrl": "http://faggnation.com/media/fagg5.mp4",
+    "hdUrl": "http://faggnation.com/media/fagg5-hd.mp4",
+    "audioUrl": "http://faggnation.com/media/fagg5.mp3",
+    "size": "287MB",
+    "description": "Episode 5"
+  },
+  {
+    "number": 6,
+    "title": "Episode 6",
+    "date": "2010-02-07",
+    "videoUrl": "http://faggnation.com/media/fagg6.mp4",
+    "hdUrl": "http://faggnation.com/media/fagg6-hd.mp4",
+    "audioUrl": "http://faggnation.com/media/fagg6.mp3",
+    "size": "314MB",
+    "description": "Episode 6"
+  },
+  {
+    "number": 7,
+    "title": "Episode 7",
+    "date": "2010-03-07",
+    "videoUrl": "http://faggnation.com/media/fagg7.mp4",
+    "hdUrl": "http://faggnation.com/media/fagg7-hd.mp4",
+    "audioUrl": "http://faggnation.com/media/fagg7.mp3",
+    "size": "323MB",
+    "description": "Episode 7"
+  },
+  {
+    "number": 8,
+    "title": "Episode 8",
+    "date": "2010-03-29",
+    "videoUrl": "http://faggnation.com/media/fagg8.mp4",
+    "size": "292MB",
+    "description": "Episode 8"
+  },
+  {
+    "number": 9,
+    "title": "Episode 9",
+    "date": "2010-04-03",
+    "videoUrl": "http://faggnation.com/media/fagg9.mp4",
+    "size": "300MB",
+    "description": "Episode 9"
+  },
+  {
+    "number": 10,
+    "title": "Episode 10",
+    "date": "2010-04-20",
+    "videoUrl": "http://faggnation.com/media/fagg10.mp4",
+    "size": "323MB",
+    "description": "Episode 10"
+  },
+  {
+    "number": 11,
+    "title": "Episode 11",
+    "date": "2010-05-12",
+    "videoUrl": "http://faggnation.com/media/fagg11.mp4",
+    "size": "447MB",
+    "description": "Episode 11"
+  },
+  {
+    "number": 12,
+    "title": "Episode 12",
+    "date": "2010-05-26",
+    "videoUrl": "http://faggnation.com/media/fagg12.mp4",
+    "size": "490MB",
+    "description": "Episode 12"
+  },
+  {
+    "number": 13,
+    "title": "Episode 13",
+    "date": "2010-06-09",
+    "videoUrl": "http://faggnation.com/media/fagg13.mp4",
+    "size": "322MB",
+    "description": "Episode 13"
+  },
+  {
+    "number": 14,
+    "title": "Episode 14",
+    "date": "2010-06-25",
+    "videoUrl": "http://faggnation.com/media/fagg14.mp4",
+    "size": "449MB",
+    "description": "Episode 14"
+  },
+  {
+    "number": 15,
+    "title": "Episode 15",
+    "date": "2010-07-07",
+    "videoUrl": "http://faggnation.com/media/fagg15.mp4",
+    "size": "364MB",
+    "description": "Episode 15"
+  },
+  {
+    "number": 16,
+    "title": "Episode 16",
+    "date": "2010-07-24",
+    "videoUrl": "http://faggnation.com/media/fagg16.mp4",
+    "size": "437MB",
+    "description": "Episode 16"
+  },
+  {
+    "number": 17,
+    "title": "Episode 17",
+    "date": "2010-08-05",
+    "videoUrl": "http://faggnation.com/media/fagg17.mp4",
+    "size": "482MB",
+    "description": "Episode 17"
+  },
+  {
+    "number": 18,
+    "title": "Episode 18",
+    "date": "2010-08-18",
+    "videoUrl": "http://faggnation.com/media/fagg18.mp4",
+    "size": "472MB",
+    "description": "Episode 18"
+  },
+  {
+    "number": 19,
+    "title": "Episode 19",
+    "date": "2010-08-31",
+    "videoUrl": "http://faggnation.com/media/fagg19.mp4",
+    "size": "375MB",
+    "description": "Episode 19 - The Final Episode"
+  }
+]
